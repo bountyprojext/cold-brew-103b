@@ -1,8 +1,8 @@
 # The 3-Minute Barista Cold Brew Concentrate Formula
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f.svg)](https://make.fun/competitions/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
-[![rank](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/bountyprojext/cold-brew-103/rank.svg)](https://make.fun/competitions/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leaderboard)
-[![reward](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/bountyprojext/cold-brew-103/reward.svg)](https://make.fun/competitions/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leaderboard)
+[![rank](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/bountyprojext/cold-brew-103b/rank.svg)](https://make.fun/competitions/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/bountyprojext/cold-brew-103b/reward.svg)](https://make.fun/competitions/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leaderboard)
 
 Bounty: https://make.fun/competitions/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f
 
